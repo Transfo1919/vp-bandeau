@@ -6,7 +6,15 @@ VideoPsalm a son propre onglet Message, mais il ne fait pas de texte défilant. 
 
 ## Lancer
 
-Double-cliquer sur `Bandeau d'alerte.bat` (Python 3 doit être installé, aucune autre dépendance).
+Copier `dist\Bandeau d'alerte.exe` sur le PC de projection et double-cliquer dessus. Aucune installation, Python n'est pas nécessaire. Le premier lancement prend quelques secondes.
+
+Depuis les sources : double-cliquer sur `Bandeau d'alerte.bat` (Python 3 requis, aucune autre dépendance).
+
+Recompiler le `.exe` (avec PyInstaller) :
+
+```
+pyinstaller --onefile --windowed --name "Bandeau d'alerte" --icon bandeau.ico --add-data "bandeau.ico;." bandeau.py
+```
 
 ## Utiliser
 

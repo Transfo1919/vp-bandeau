@@ -197,6 +197,11 @@ class Commande:
         self.ecrans = lister_ecrans()
         self.racine = tk.Tk()
         self.racine.title("Bandeau d'alerte")
+        base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+        try:
+            self.racine.iconbitmap(os.path.join(base, "bandeau.ico"))
+        except Exception:
+            pass
         self.racine.attributes("-topmost", True)
         if position_test:
             self.racine.geometry(position_test)
