@@ -2,6 +2,12 @@
 
 Un bandeau qui défile en bas (ou en haut) de l'écran de projection, par-dessus VideoPsalm, pour une alerte pendant le culte : parents attendus à l'accueil des enfants, véhicule à déplacer, téléphones en silencieux.
 
+![Le bandeau rouge défile en bas de la projection : « Les parents de l'enfant Léa sont attendus à l'accueil des enfants. »](docs/defilement_parents.gif)
+
+Le bandeau passe par-dessus le chant projeté, sans l'arrêter. Il peut aussi défiler en haut, en grand :
+
+![Le bandeau bleu défile en haut de la projection : « Merci de mettre vos téléphones en silencieux. »](docs/defilement_telephones.gif)
+
 VideoPsalm a son propre onglet Message, mais il ne fait pas de texte défilant. Ce programme est séparé : il ne touche ni à VideoPsalm ni à ses fichiers.
 
 | Un message tout prêt | Couleur et taille au choix | Réglages |
