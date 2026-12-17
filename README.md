@@ -8,22 +8,22 @@ VideoPsalm a son propre onglet Message, mais il ne fait pas de texte défilant. 
 
 Copier `dist\Bandeau d'alerte.exe` sur le PC de projection et double-cliquer dessus. Aucune installation, Python n'est pas nécessaire. Le premier lancement prend quelques secondes.
 
-Depuis les sources : double-cliquer sur `Bandeau d'alerte.bat` (Python 3 requis, aucune autre dépendance).
+Depuis les sources : `pip install customtkinter`, puis double-cliquer sur `Bandeau d'alerte.bat` (Python 3 requis).
 
 Recompiler le `.exe` (avec PyInstaller) :
 
 ```
-pyinstaller --onefile --windowed --name "Bandeau d'alerte" --icon bandeau.ico --add-data "bandeau.ico;." bandeau.py
+pyinstaller --onefile --windowed --name "Bandeau d'alerte" --icon bandeau.ico --add-data "bandeau.ico;." --collect-data customtkinter bandeau.py
 ```
 
 ## Utiliser
 
-1. Écrire le message, ou en choisir un dans **Modèles** puis compléter les ………
-2. Choisir la couleur : Alerte (rouge), Information (jaune), Annonce (bleu), Discret (noir).
-3. Choisir le nombre de passages (3 par défaut). Le bandeau disparaît tout seul après le dernier passage.
-4. **Afficher** (ou `Ctrl+Entrée`). **Retirer** (ou `Échap`) l'enlève tout de suite.
+1. Écrire le message, ou toucher un message dans **Mes messages**. S'il contient des ………, elles sont déjà sélectionnées : il suffit de taper le nom ou la plaque par-dessus.
+2. Choisir la couleur d'une pastille, ou **Autre…** pour n'importe quelle couleur. Le texte passe tout seul en noir ou en blanc, selon ce qui se lit le mieux.
+3. Régler l'apparence : taille (petit, moyen, grand), police (moderne, lisible, classique), vitesse, position (en bas ou en haut) et nombre de passages. L'**Aperçu** en haut de la fenêtre montre le résultat en direct.
+4. **Afficher le bandeau** (ou `Ctrl+Entrée`). **Retirer** (ou `Échap`) l'enlève tout de suite. Sinon il disparaît tout seul après le dernier passage ; la barre du bas indique le passage en cours.
 
-**Garder comme modèle** ajoute le message à la liste. Les modèles et les réglages sont gardés dans `%APPDATA%\vp-bandeau\reglages.json`.
+**＋ Garder dans mes messages** ajoute le message à la liste, la croix ✕ l'en retire. Les messages et les réglages sont gardés dans `%APPDATA%\vp-bandeau\reglages.json` ; ceux de la première version sont repris.
 
 ## Comment il se comporte
 
