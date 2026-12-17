@@ -4,9 +4,17 @@ Un bandeau qui défile en bas (ou en haut) de l'écran de projection, par-dessus
 
 VideoPsalm a son propre onglet Message, mais il ne fait pas de texte défilant. Ce programme est séparé : il ne touche ni à VideoPsalm ni à ses fichiers.
 
+| Écrire le message | Couleur et taille au choix | Réglages |
+|---|---|---|
+| ![Fenêtre : aperçu, message et mes messages](docs/fenetre_haut.png) | ![Bandeau jaune, grande taille, police classique](docs/fenetre_jaune.png) | ![Apparence, passages et écran de projection](docs/fenetre_reglages.png) |
+
+L'aperçu en haut défile en direct, avec la couleur, la taille et la police choisies.
+
 ## Lancer
 
-Copier `dist\Bandeau d'alerte.exe` sur le PC de projection et double-cliquer dessus. Aucune installation, Python n'est pas nécessaire. Le premier lancement prend quelques secondes.
+Télécharger `Bandeau-d-alerte.exe` dans la dernière [release](../../releases/latest), le copier sur le PC de projection et double-cliquer dessus. Aucune installation, Python n'est pas nécessaire. Le premier lancement prend quelques secondes.
+
+Au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur » (le fichier n'est pas signé) : cliquer sur **Informations complémentaires**, puis **Exécuter quand même**.
 
 Depuis les sources : `pip install customtkinter`, puis double-cliquer sur `Bandeau d'alerte.bat` (Python 3 requis).
 
