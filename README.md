@@ -13,8 +13,12 @@ Depuis les sources : `pip install customtkinter`, puis double-cliquer sur `Bande
 Recompiler le `.exe` (avec PyInstaller) :
 
 ```
-pyinstaller --onefile --windowed --name "Bandeau d'alerte" --icon bandeau.ico --add-data "bandeau.ico;." --collect-data customtkinter bandeau.py
+pyinstaller --onefile --windowed --noupx --name "Bandeau d'alerte" --icon bandeau.ico --add-data "bandeau.ico;." --collect-data customtkinter --version-file version_info.txt bandeau.py
 ```
+
+`version_info.txt` donne au `.exe` son nom, sa description et sa version (clic droit > Propriétés > Détails) : un fichier sans ces informations paraît plus suspect aux antivirus. Penser à y changer le numéro de version à chaque nouvelle release.
+
+Si Microsoft Defender bloque un jour le `.exe`, le signaler comme faux positif sur https://www.microsoft.com/wdsi/filesubmission (choisir « Incorrectly detected as malware »).
 
 ## Utiliser
 
