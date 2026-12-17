@@ -4,9 +4,9 @@ Un bandeau qui défile en bas (ou en haut) de l'écran de projection, par-dessus
 
 VideoPsalm a son propre onglet Message, mais il ne fait pas de texte défilant. Ce programme est séparé : il ne touche ni à VideoPsalm ni à ses fichiers.
 
-| Écrire le message | Couleur et taille au choix | Réglages |
+| Un message tout prêt | Couleur et taille au choix | Réglages |
 |---|---|---|
-| ![Fenêtre : aperçu, message et mes messages](docs/fenetre_haut.png) | ![Bandeau jaune, grande taille, police classique](docs/fenetre_jaune.png) | ![Apparence, passages et écran de projection](docs/fenetre_reglages.png) |
+| ![Message pour le parking, bandeau rouge](docs/fenetre_message.png) | ![Message pour la chorale, bandeau bleu en grand](docs/fenetre_chorale.png) | ![Couleur, apparence, passages et écran de projection](docs/fenetre_reglages.png) |
 
 L'aperçu en haut défile en direct, avec la couleur, la taille et la police choisies.
 

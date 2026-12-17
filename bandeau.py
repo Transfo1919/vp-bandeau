@@ -83,10 +83,12 @@ POSITIONS = ["En bas", "En haut"]
 
 DEFAUT = {
     "modeles": [
+        "Les personnes garées dans l'allée de l'église sont priées de déplacer leur véhicule.",
+        "Les membres de la chorale JASPE sont priés de monter à l'étage.",
+        "La classe des enfants est ouverte, pour tous les enfants de 6 à 10 ans.",
         "Les parents de l'enfant ……… sont attendus à l'accueil des enfants.",
         "Le propriétaire du véhicule immatriculé ……… est prié de se présenter à l'accueil.",
         "Merci de mettre vos téléphones en silencieux.",
-        "Le culte va commencer dans 5 minutes.",
     ],
     "fond": "#D62C2C",
     "taille_nom": "Moyen",
